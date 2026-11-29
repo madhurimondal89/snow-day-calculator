@@ -134,7 +134,7 @@ export default async function HomePage() {
       <section
         style={{
           position: 'relative',
-          padding: '3.5rem 0 2.5rem 0',
+          padding: '2rem 0 1.75rem 0',
           background: 'radial-gradient(ellipse at 50% 0%, rgba(56, 189, 248, 0.18) 0%, transparent 70%)',
           overflow: 'hidden',
           borderBottom: '1px solid var(--border-color)',
@@ -364,20 +364,20 @@ export default async function HomePage() {
             <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
               Explore real-time high-resolution map overlays for forecast precipitation, snow, temperature vectors, and wind speed.
             </p>
-            <span style={{ fontSize: '0.8rem', color: '#10b981', fontWeight: 600, display: 'inline-flex', alignItems: 'center', gap: '0.25rem', marginTop: '0.75rem' }}>
+            <span style={{ fontSize: '0.8rem', color: 'var(--brand-emerald)', fontWeight: 600, display: 'inline-flex', alignItems: 'center', gap: '0.25rem', marginTop: '0.75rem' }}>
               Open Live Radar <ArrowRight size={13} />
             </span>
           </Link>
 
           <Link href="/snow-day-predictor" className="glass-card" style={{ padding: '1.75rem', display: 'block' }}>
             <div style={{ width: '42px', height: '42px', borderRadius: '12px', background: 'rgba(245, 158, 11, 0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1rem' }}>
-              <Snowflake size={22} color="#f59e0b" />
+              <Snowflake size={22} color="var(--brand-amber)" />
             </div>
             <h3 style={{ fontSize: '1.15rem', fontWeight: 700, marginBottom: '0.4rem' }}>Snow Day Predictor Guide</h3>
             <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
               In-depth breakdown of how municipal school cancellation decisions interact with road temperatures and plowing logistics.
             </p>
-            <span style={{ fontSize: '0.8rem', color: '#f59e0b', fontWeight: 600, display: 'inline-flex', alignItems: 'center', gap: '0.25rem', marginTop: '0.75rem' }}>
+            <span style={{ fontSize: '0.8rem', color: 'var(--brand-amber)', fontWeight: 600, display: 'inline-flex', alignItems: 'center', gap: '0.25rem', marginTop: '0.75rem' }}>
               Learn More <ArrowRight size={13} />
             </span>
           </Link>

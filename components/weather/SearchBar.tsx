@@ -143,19 +143,22 @@ export const SearchBar: React.FC<SearchBarProps> = ({
   return (
     <div ref={containerRef} className={`search-container ${className}`} style={{ position: 'relative', width: '100%' }}>
       <div
+        className="search-input-shell"
         style={{
           display: 'flex',
           alignItems: 'center',
           background: 'var(--bg-input)',
-          border: '1px solid var(--border-color)',
+          border: '1px solid var(--border-input)',
           borderRadius: 'var(--radius-full)',
-          padding: '0.6rem 1rem',
+          padding: '0.55rem 0.85rem',
           backdropFilter: 'blur(10px)',
           boxShadow: 'var(--shadow-sm)',
           transition: 'border-color var(--transition-fast), box-shadow var(--transition-fast)',
+          width: '100%',
+          minWidth: 0,
         }}
       >
-        <Search size={18} style={{ color: 'var(--text-muted)', marginRight: '0.6rem', flexShrink: 0 }} />
+        <Search size={18} style={{ color: 'var(--text-muted)', marginRight: '0.5rem', flexShrink: 0 }} />
         <input
           ref={inputRef}
           type="text"
@@ -171,9 +174,10 @@ export const SearchBar: React.FC<SearchBarProps> = ({
           autoFocus={autoFocus}
           style={{
             flex: 1,
+            minWidth: 0,
+            width: '100%',
             background: 'transparent',
             border: 'none',
-            outline: 'none',
             color: 'var(--text-primary)',
             fontSize: '0.95rem',
           }}

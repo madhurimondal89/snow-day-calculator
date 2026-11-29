@@ -53,11 +53,9 @@ export const Header: React.FC = () => {
               style={{
                 fontFamily: 'var(--font-display)',
                 fontWeight: 800,
-                fontSize: '1.2rem',
+                fontSize: '1.15rem',
                 letterSpacing: '-0.03em',
-                background: 'linear-gradient(to right, #38bdf8, #818cf8)',
-                WebkitBackgroundClip: 'text',
-                WebkitTextFillColor: 'transparent',
+                color: 'var(--text-primary)',
                 display: 'block',
                 lineHeight: 1.1,
               }}
@@ -186,7 +184,7 @@ export const Header: React.FC = () => {
               gap: '0.35rem',
               padding: '0.45rem 0.85rem',
               borderRadius: 'var(--radius-full)',
-              background: 'var(--accent-primary)',
+              background: 'var(--accent-solid)',
               color: '#ffffff',
               fontSize: '0.82rem',
               fontWeight: 700,

@@ -130,7 +130,7 @@ export const SnowDayCalculatorView: React.FC<SnowDayCalculatorViewProps> = ({
                 style={{
                   padding: '0.3rem 0.75rem',
                   borderRadius: 'var(--radius-full)',
-                  background: isActive ? 'var(--accent-primary)' : 'var(--bg-glass)',
+                  background: isActive ? 'var(--accent-solid)' : 'var(--bg-glass)',
                   border: `1px solid ${isActive ? 'transparent' : 'var(--border-color)'}`,
                   color: isActive ? '#ffffff' : 'var(--text-primary)',
                   fontSize: '0.8rem',

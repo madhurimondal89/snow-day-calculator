@@ -44,9 +44,10 @@ export const SnowDayTimeline: React.FC<SnowDayTimelineProps> = ({ weather }) => 
         }}
       >
         {hourly.map((h, idx) => {
-          const date = new Date(h.time);
-          const hour = date.getHours();
-          const hourLabel = date.toLocaleTimeString('en-US', { hour: 'numeric', hour12: true });
+          const timeMatch = typeof h.time === 'string' ? h.time.match(/T(\d{2})/) : null;
+          const hour = timeMatch ? parseInt(timeMatch[1], 10) : new Date(h.time).getUTCHours();
+          const hourLabel =
+            hour === 0 ? '12 AM' : hour < 12 ? `${hour} AM` : hour === 12 ? '12 PM' : `${hour - 12} PM`;
           const isCommute = hour >= 6 && hour <= 9;
           const isOvernight = hour >= 22 || hour < 6;
 
