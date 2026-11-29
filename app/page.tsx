@@ -26,7 +26,9 @@ export const revalidate = 900; // 15 minutes ISR
 const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://snowdaycalculatorfree.com').replace(/\/+$/, '');
 
 export const metadata: Metadata = {
-  title: 'Free Snow Day Calculator — Snow Day Predictor',
+  title: {
+    absolute: 'Free Snow Day Calculator — Snow Day Predictor',
+  },
   description:
     'Calculate your snow day probability using snowfall, temperature, ice, wind and winter weather forecasts. Free Snow Day Calculator and Snow Day Predictor.',
   alternates: {

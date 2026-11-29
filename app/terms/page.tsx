@@ -4,7 +4,7 @@ import { Metadata } from 'next';
 const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://snowdaycalculatorfree.com').replace(/\/+$/, '');
 
 export const metadata: Metadata = {
-  title: 'Terms of Service | Snow Day Calculator Free',
+  title: 'Terms of Service',
   description: 'Terms of Service and non-binding meteorological disclaimer for Snow Day Calculator Free.',
   alternates: {
     canonical: `${siteUrl}/terms`,

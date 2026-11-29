@@ -27,29 +27,19 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const loc = await resolveLocationFromSlug(params.location);
   if (!loc) {
     return {
-      title: 'Location Not Found | Snow Day Calculator Free',
+      title: 'Location Not Found',
     };
   }
 
   const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://snowdaycalculatorfree.com').replace(/\/+$/, '');
   const regionLabel = loc.region || loc.country;
   const title = `Snow Day Calculator for ${loc.name}, ${regionLabel}`;
-  const description = `Calculate the estimated snow day probability for ${loc.name}, ${regionLabel}. Accurate winter weather forecast analysis including overnight snowfall, ice hazards, and morning commute temperatures.`;
+  const description = `Calculate snow day probability for ${loc.name}, ${regionLabel} using overnight snowfall, ice hazards and morning commute temperatures.`;
   const canonicalUrl = `${siteUrl}/snow-day-calculator/${params.location}`;
 
   return {
     title,
     description,
-    keywords: [
-      `${loc.name.toLowerCase()} snow day calculator`,
-      `snow day predictor ${loc.name.toLowerCase()}`,
-      `will schools close tomorrow in ${loc.name.toLowerCase()}`,
-      `${loc.name.toLowerCase()} school closing probability`,
-      `${loc.name.toLowerCase()} snow forecast`,
-      `snow day chances ${loc.name.toLowerCase()}`,
-      `winter weather prediction ${loc.name.toLowerCase()}`,
-      `${loc.name.toLowerCase()} school cancellations`,
-    ],
     alternates: {
       canonical: canonicalUrl,
     },

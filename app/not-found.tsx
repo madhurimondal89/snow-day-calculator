@@ -1,6 +1,16 @@
 import React from 'react';
+import { Metadata } from 'next';
 import Link from 'next/link';
 import { Snowflake, Home, Sparkles, CloudSnow, Compass, ArrowRight } from 'lucide-react';
+
+export const metadata: Metadata = {
+  title: 'Page Not Found',
+  description: 'The requested page or location forecast could not be found.',
+  robots: {
+    index: false,
+    follow: true,
+  },
+};
 
 export default function NotFound() {
   return (

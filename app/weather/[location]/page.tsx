@@ -41,8 +41,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
-  const title = `${loc.name} Weather Today, Hourly & 7-Day Forecast | Snow Day Calculator Free`;
-  const description = `Check ${loc.name} weather today, hourly forecast, temperature, rain probability, wind, humidity, AQI and 7-day extended forecast. Real meteorological data from Snow Day Calculator Free.`;
+  const title = `${loc.name} Weather Today, Hourly & 7-Day Forecast`;
+  const description = `Check ${loc.name} weather today, hourly forecast, temperature, rain probability, wind, humidity, AQI and 7-day forecast.`;
   const canonicalUrl = getLocationCanonicalUrl(params.location);
 
   return {

@@ -5,7 +5,7 @@ import { ShieldCheck } from 'lucide-react';
 const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://snowdaycalculatorfree.com').replace(/\/+$/, '');
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | Snow Day Calculator Free',
+  title: 'Privacy Policy',
   description: 'Snow Day Calculator Free privacy-first policy: zero tracking databases, privacy-preserving location requests, and client-side preferences.',
   alternates: {
     canonical: `${siteUrl}/privacy`,

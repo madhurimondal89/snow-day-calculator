@@ -1,0 +1,30 @@
+# Snow Day Calculator Free — Full Documentation for AI Systems
+
+> Snow Day Calculator Free (https://snowdaycalculatorfree.com) is a privacy-first, real-time winter weather and school closure probability calculator built on open-access numerical weather prediction (NWP) models.
+
+## How the Snow Day Prediction Engine Works
+Our deterministic meteorological engine evaluates upcoming 24-to-48-hour atmospheric conditions to estimate the likelihood (0%–99%) of a school cancellation or delayed opening:
+1. **Overnight & Morning Snowfall Accumulation:** Total predicted snow depth during school bus transit hours (typically 10:00 PM – 8:00 AM local time).
+2. **Freezing Rain & Ice Hazard Detection:** Identifies sleet, freezing rain, and black ice risk when surface temperatures hover near 0°C (32°F) with liquid precipitation.
+3. **Wind Speed & Wind Chill:** Evaluates blowing snow, drifting visibility hazards, and extreme cold thresholds.
+4. **Regional Snow Readiness:** Accounts for regional snow-clearing infrastructure (e.g., northern cities like Buffalo or Minneapolis require higher snowfall thresholds than southern cities like Atlanta or Dallas).
+
+## Meteorological Data Sources
+All weather forecasts are fetched server-side with 15-minute caching and automatic failover:
+- **MET Norway (api.met.no):** Locationforecast 2.0 global numerical weather predictions.
+- **Open-Meteo (open-meteo.com):** High-resolution weather, snowfall, geocoding, and Air Quality (AQI) data under CC BY 4.0.
+- **NOAA National Weather Service / MSC Environment Canada / FMI:** Regional severe weather and winter modeling where applicable.
+- **OpenFreeMap & OpenStreetMap:** Interactive vector basemaps under ODbL.
+
+## Disclaimer
+Snow Day Calculator Free provides an automated, weather-based probability estimate for informational and planning purposes only. It is not an official school closure notification service. Final closure decisions are always made by local school districts and municipal transportation authorities.
+
+## Key URLs
+- Homepage: https://snowdaycalculatorfree.com/
+- Snow Day Calculator: https://snowdaycalculatorfree.com/snow-day-calculator
+- Snow Day Predictor: https://snowdaycalculatorfree.com/snow-day-predictor
+- Snow Forecast & Radar: https://snowdaycalculatorfree.com/snow-forecast
+- Weather Map: https://snowdaycalculatorfree.com/weather-map
+- Weather Directory: https://snowdaycalculatorfree.com/weather
+- Data Sources: https://snowdaycalculatorfree.com/data-sources
+- Sitemap: https://snowdaycalculatorfree.com/sitemap.xml

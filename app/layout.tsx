@@ -15,22 +15,6 @@ export const metadata: Metadata = {
   },
   description:
     'Calculate your snow day probability using snowfall, temperature, ice, wind and winter weather forecasts. Free Snow Day Calculator and Snow Day Predictor.',
-  keywords: [
-    'snow day calculator',
-    'free snow day calculator',
-    'snow day predictor',
-    'snow day prediction',
-    'snow day probability',
-    'will tomorrow be a snow day',
-    'school snow day calculator',
-    'school closing predictor',
-    'will schools be closed tomorrow',
-    'snow day calculator by zip code',
-    'snow day forecast',
-    'snowfall forecast',
-    'winter weather prediction',
-    'school closure forecast',
-  ],
   authors: [{ name: 'Snow Day Calculator Free' }],
   creator: 'Snow Day Calculator Free',
   publisher: 'Snow Day Calculator Free',
@@ -51,9 +35,6 @@ export const metadata: Metadata = {
       'max-image-preview': 'large',
       'max-snippet': -1,
     },
-  },
-  alternates: {
-    canonical: siteUrl,
   },
   openGraph: {
     type: 'website',

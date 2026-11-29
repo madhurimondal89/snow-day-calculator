@@ -5,7 +5,7 @@ import { Database, ExternalLink, ShieldCheck, CheckCircle2 } from 'lucide-react'
 const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://snowdaycalculatorfree.com').replace(/\/+$/, '');
 
 export const metadata: Metadata = {
-  title: 'Data Sources & Meteorological Attribution | Snow Day Calculator Free',
+  title: 'Data Sources & Meteorological Attribution',
   description:
     'Complete transparency and official attribution for MET Norway, NOAA NWS, MSC Environment Canada, Open-Meteo, FMI, and OpenStreetMap data providers.',
   alternates: {

@@ -10,7 +10,7 @@ import { LocationInfo } from '@/lib/weather/types/weather';
 export const revalidate = 900; // 15 minutes ISR
 
 export const metadata: Metadata = {
-  title: 'Snow Day Calculator — Snow Day Probability & Predictor | Snow Day Calculator Free',
+  title: 'Snow Day Calculator — Probability & Predictor',
   description:
     'Calculate your estimated snow day probability using snowfall, temperature, ice, wind and winter weather forecasts. Real-time deterministic meteorological analysis.',
   robots: {

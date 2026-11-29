@@ -138,7 +138,7 @@ export const Header: React.FC = () => {
           </Link>
 
           <Link
-            href="/maps"
+            href="/weather-map"
             style={{
               display: 'flex',
               alignItems: 'center',

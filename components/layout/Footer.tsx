@@ -110,7 +110,7 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
-                <Link href="/maps" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                <Link href="/weather-map" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
                   <Map size={13} color="#10b981" /> Live Weather Map & Radar
                 </Link>
               </li>

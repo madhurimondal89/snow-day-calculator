@@ -3,6 +3,18 @@ const nextConfig = {
   output: process.env.NEXT_OUTPUT_STANDALONE === '1' ? 'standalone' : undefined,
   reactStrictMode: true,
   poweredByHeader: false,
+  redirects: async () => [
+    {
+      source: '/maps',
+      destination: '/weather-map',
+      permanent: true,
+    },
+    {
+      source: '/forecast/:city',
+      destination: '/weather/:city',
+      permanent: true,
+    },
+  ],
   headers: async () => [
     {
       source: '/:path*',

@@ -5,7 +5,7 @@ import { Mail, MessageSquare, Globe, Heart } from 'lucide-react';
 const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://snowdaycalculatorfree.com').replace(/\/+$/, '');
 
 export const metadata: Metadata = {
-  title: 'Contact & Inquiries | Snow Day Calculator Free',
+  title: 'Contact & Inquiries',
   description: 'Get in touch with the Snow Day Calculator Free maintainers and meteorological contributors.',
   alternates: {
     canonical: `${siteUrl}/contact`,

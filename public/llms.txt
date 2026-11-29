@@ -1,0 +1,28 @@
+# Snow Day Calculator Free
+
+> Free, real-time snow day probability calculator and winter weather forecast platform for 72+ snow-belt cities across the US, Canada, UK, Europe, and Asia. Powered by open meteorological models from MET Norway, Open-Meteo, NOAA NWS, and Environment Canada.
+
+## Core Tools
+- [Snow Day Calculator (Home)](https://snowdaycalculatorfree.com/): Interactive snow day probability calculator with live winter radar
+- [Snow Day Calculator Tool](https://snowdaycalculatorfree.com/snow-day-calculator): City and ZIP code school closure probability engine
+- [Snow Day Predictor](https://snowdaycalculatorfree.com/snow-day-predictor): Winter storm cancellation analytics
+- [Snow Forecast & Live Radar](https://snowdaycalculatorfree.com/snow-forecast): Interactive snowfall accumulation and precipitation radar
+- [Interactive Weather Map](https://snowdaycalculatorfree.com/weather-map): Global weather layers including precipitation, temperature, wind, clouds, and AQI
+- [City Weather Directory](https://snowdaycalculatorfree.com/weather): Real-time 7-day and hourly weather forecasts for global cities
+
+## Popular Snow-Belt Cities
+- [New York Snow Day Calculator](https://snowdaycalculatorfree.com/snow-day-calculator/new-york)
+- [Buffalo Snow Day Calculator](https://snowdaycalculatorfree.com/snow-day-calculator/buffalo)
+- [Boston Snow Day Calculator](https://snowdaycalculatorfree.com/snow-day-calculator/boston)
+- [Chicago Snow Day Calculator](https://snowdaycalculatorfree.com/snow-day-calculator/chicago)
+- [Denver Snow Day Calculator](https://snowdaycalculatorfree.com/snow-day-calculator/denver)
+- [Minneapolis Snow Day Calculator](https://snowdaycalculatorfree.com/snow-day-calculator/minneapolis)
+- [Toronto Snow Day Calculator](https://snowdaycalculatorfree.com/snow-day-calculator/toronto)
+- [Montreal Snow Day Calculator](https://snowdaycalculatorfree.com/snow-day-calculator/montreal)
+
+## Data Sources, Methodology & Trust
+- [Data Sources & Attribution](https://snowdaycalculatorfree.com/data-sources): Full attribution for MET Norway, Open-Meteo, NOAA NWS, MSC Environment Canada, FMI, and OpenStreetMap
+- [About Us](https://snowdaycalculatorfree.com/about): Mission, deterministic calculation architecture, and privacy-first design
+- [Privacy Policy](https://snowdaycalculatorfree.com/privacy): Zero tracking database policy
+- [Terms of Service](https://snowdaycalculatorfree.com/terms): Informational meteorological disclaimer
+- [Contact](https://snowdaycalculatorfree.com/contact): Contact maintainers at contact@snowdaycalculatorfree.com

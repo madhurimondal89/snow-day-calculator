@@ -6,7 +6,7 @@ import { WeatherMapLazy } from '@/components/map/WeatherMapLazy';
 import { AdSenseBanner } from '@/components/ads/AdSenseBanner';
 
 export const metadata: Metadata = {
-  title: 'Interactive Weather Maps & Live Radar | Snow Day Calculator Free',
+  title: 'Interactive Weather Maps & Live Radar',
   description:
     'Explore global forecast precipitation, snowfall accumulation, temperature heatmaps, and wind speed vectors on our interactive high-resolution weather map.',
   alternates: {

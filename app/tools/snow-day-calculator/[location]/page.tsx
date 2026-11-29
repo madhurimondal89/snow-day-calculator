@@ -49,11 +49,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const loc = await resolveLocationFromSlug(params.location);
   if (!loc) {
     return {
-      title: 'Location Not Found | Snow Day Calculator Free',
+      title: 'Location Not Found',
     };
   }
 
-  const title = `${loc.name} Snow Day Calculator & Snow Probability | Snow Day Calculator Free`;
+  const title = `${loc.name} Snow Day Calculator & Snow Probability`;
   const description = `Calculate the estimated snow day probability for ${loc.name}. Accurate winter weather forecast analysis including overnight snowfall, ice hazard and morning commute temperatures.`;
   const canonicalUrl = `${process.env.NEXT_PUBLIC_SITE_URL || 'https://snowdaycalculatorfree.com'}/snow-day-calculator/${params.location}`;
 

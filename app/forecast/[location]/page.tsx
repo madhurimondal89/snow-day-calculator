@@ -34,11 +34,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const loc = await resolveLocationFromSlug(params.location);
   if (!loc) {
     return {
-      title: 'Location Not Found | Snow Day Calculator Free',
+      title: 'Location Not Found',
     };
   }
 
-  const title = `${loc.name} Weather Forecast, Hourly & 7-Day Trend | Snow Day Calculator Free`;
+  const title = `${loc.name} Weather Forecast, Hourly & 7-Day Trend`;
   const description = `Detailed ${loc.name} weather forecast, 24-hour hourly temperatures, rain & snowfall accumulation, humidity, AQI air quality and winter weather risk metrics.`;
 
   return {
